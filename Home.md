@@ -62,9 +62,9 @@ Teams: Section 7 is essential for collaborative development
 Quick Start 🚀
 Choose your learning path:
 
-[Begin with basics](https://github.com/namdevnaman/Git-and-Github/wiki/1_Git%20and%20Github.md)
-[Jump to terminology](https://github.com/namdevnaman/Git-and-Github/wiki/2_Terminology.md)
-[Explore advanced topics](https://github.com/namdevnaman/Git-and-Github/wiki/6_Rebase%20and%20reflog.md)
+[Begin with basics](https://github.com/namdevnaman/Git-and-Github/wiki/Git%20and%20Github.md)
+[Jump to terminology](https://github.com/namdevnaman/Git-and-Github/wiki/Terminology.md)
+[Explore advanced topics](https://github.com/namdevnaman/Git-and-Github/wiki/Rebase%20and%20reflog.md)
 
 Feel free to navigate through the sections in any order that suits your learning needs. Each page contains detailed explanations, examples, and best practices to help you master Git and GitHub.
 Happy learning! 🎉
